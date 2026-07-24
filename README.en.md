@@ -22,16 +22,12 @@ A web application built with HTML, CSS, and JavaScript to help users stay focuse
 - CSS3
 - JavaScript (Vanilla JavaScript)
 
-## 📷 Preview
-
-Add a screenshot or GIF of the project here.
-
 ## ▶️ Getting Started
 
 1. Clone the repository:
 
 ```bash
-git clone REPOSITORY_URL
+git clone github.com/GabrielPiresC/pomodoro
 ```
 
 2. Open the project folder.
