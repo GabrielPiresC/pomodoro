@@ -22,16 +22,12 @@ Aplicação web desenvolvida com HTML, CSS e JavaScript para auxiliar na técnic
 - CSS3
 - JavaScript (Vanilla JS)
 
-## 📷 Preview
-
-Adicione aqui uma captura de tela do projeto.
-
 ## ▶️ Como Executar
 
 1. Clone o repositório:
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone github.com/GabrielPiresC/pomodoro
 ```
 
 2. Abra a pasta do projeto.
