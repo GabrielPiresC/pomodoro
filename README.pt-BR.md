@@ -27,10 +27,12 @@ Aplicação web desenvolvida com HTML, CSS e JavaScript para auxiliar na técnic
 1. Clone o repositório:
 
 ```bash
-git clone github.com/GabrielPiresC/pomodoro
+git clone https://github.com/GabrielPiresC/pomodoro
 ```
 
-2. Abra a pasta do projeto.
+2. Abra a pasta do projeto:
+
+cd pomodoro
 
 3. Execute o arquivo:
 
